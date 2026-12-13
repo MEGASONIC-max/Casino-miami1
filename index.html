@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="CasinoMiami — premium casino and sportsbook experience.">
+  <title>CasinoMiami | Play Beyond Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="CasinoMiami home"><span class="brand-mark">C</span><span>CASINO<span class="brand-light">MIAMI</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#casino">Casino</a><a href="#sports">Sports</a><a href="#sports">In-Play</a><a href="#promotions">Promotions</a><a href="#vip">VIP</a><a href="#support">Support</a>
+    </nav>
+    <div class="account-actions"><button class="btn btn-ghost" id="signin">Sign In</button><button class="btn btn-primary" id="register">Register</button></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> THE MIAMI NIGHTLIFE, REIMAGINED</div>
+        <h1>PLAY BEYOND<br><span>ORDINARY.</span></h1>
+        <p>A premium destination for casino entertainment and live sports. Discover the experience — responsible play, always.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-large" href="#casino">Explore Casino <span>↗</span></a><a class="btn btn-outline btn-large" href="#sports">Explore Sports</a></div>
+        <div class="hero-note"><span class="note-dot"></span> Provider-connected content appears when authorized services are configured.</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract neon Miami skyline illustration"><div class="sun"></div><div class="skyline skyline-one"></div><div class="skyline skyline-two"></div><div class="hero-ring"></div><div class="hero-stamp">MIAMI<br><small>AFTER DARK</small></div></div>
+    </section>
+    <section class="ticker"><span>CASINO</span><i></i><span>SPORTSBOOK</span><i></i><span>LIVE EXPERIENCE</span><i></i><span>PLAY RESPONSIBLY</span></section>
+    <section class="section" id="promotions">
+      <div class="section-head"><div><div class="eyebrow">EXCLUSIVE OFFERS</div><h2>Promotions <span>&amp; Rewards</span></h2></div><span class="status-pill"><b></b> CONFIGURATION REQUIRED</span></div>
+      <article class="promo-card"><div class="promo-copy"><div class="promo-label">FEATURED PROMOTION · NOT ACTIVE</div><h3>Get 50% back if<br>your bet doesn’t land.</h3><p>Up to <strong>500 Stars</strong> — promotion terms, eligibility, funding source and claim service must be approved and configured before this offer can go live.</p><button class="btn btn-disabled" disabled title="Promotion is not configured">Claim unavailable</button></div><div class="promo-visual"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="big-percent">50<span>%</span></div><div class="visual-caption">BACK ON ELIGIBLE BETS</div></div></article>
+    </section>
+    <section class="section" id="casino"><div class="section-head"><div><div class="eyebrow">DISCOVER YOUR NEXT FAVOURITE</div><h2>Casino <span>Collection</span></h2></div><span class="muted">Games appear after provider approval</span></div>
+      <div class="category-tabs" role="tablist" aria-label="Game categories"><button class="tab active" data-category="Live Casino">Live Casino</button><button class="tab" data-category="New Games">New Games</button><button class="tab" data-category="Crash Games">Crash Games</button><button class="tab" data-category="Slots">Slots</button><button class="tab" data-category="Xmas Specials">Xmas Specials</button></div>
+      <div class="game-grid" id="gameGrid"><div class="empty-state"><div class="empty-icon">✦</div><h3>Game lobby awaiting provider connection</h3><p>Games will be listed only after an authorized provider confirms availability and a working launch integration.</p></div></div>
+    </section>
+    <section class="section sports-section" id="sports"><div class="section-head"><div><div class="eyebrow">THE ACTION STARTS HERE</div><h2>Sports <span>Central</span></h2></div><span class="status-pill"><b></b> LIVE FEED NOT CONNECTED</span></div>
+      <div class="sports-layout"><div class="sports-menu"><div class="sport-selected">All Sports <span>—</span></div><div>Football</div><div>Basketball</div><div>Hockey</div><div>Tennis</div><div>Volleyball</div><div>Baseball</div></div><div class="sports-content"><div class="sports-banner"><div><span class="eyebrow">YOUR GAME. YOUR MOMENT.</span><h3>Every match has a story.</h3><p>Live scores, fixtures, markets and odds will be sourced from an approved sportsbook feed.</p></div><div class="live-orb">LIVE<br><small>SPORTS</small></div></div><div class="empty-state compact"><h3>No events available</h3><p>Sports data is unavailable until a licensed provider is configured. No sample odds or fixtures are displayed.</p></div></div></div>
+      <div class="league-row"><span>TOP LEAGUES</span><div>UEFA Champions League</div><div>Europa League</div><div>Premier League</div><div>La Liga</div><div>Serie A</div><div>Bundesliga</div><div>NBA</div><div>NHL</div></div>
+    </section>
+    <section class="section feature-grid" id="vip"><article class="feature-card crown"><div class="eyebrow">SEASONAL COMPETITION · INACTIVE</div><h2>The Crown<br><span>Race</span></h2><p>Advertised prize: 1,050 Stars + 200 FS. Prize, eligibility, countdown, rankings and leaderboard remain hidden until the promotion is legally approved and backed by verified server data.</p><span class="status-pill">NOT CONFIGURED</span></article><article class="feature-card jackpot"><div class="eyebrow">JACKPOT · UNAVAILABLE</div><h2>Naija’s Biggest<br><span>Jackpot</span></h2><p>Jackpot amount, eligible games and verified winner history require an approved jackpot operator and a live data source.</p><span class="status-pill">NOT CONNECTED</span></article></section>
+    <section class="section account-panel"><div><div class="eyebrow">YOUR ACCOUNT</div><h2>Your Stars. <span>Your experience.</span></h2><p>Stars balance, deposits, withdrawals and betting are disabled until the operator defines the Stars model, obtains required approvals and connects verified services.</p></div><div class="wallet-actions"><button class="btn btn-disabled" disabled>Deposit</button><button class="btn btn-disabled" disabled>Withdraw</button></div></section>
+    <section class="section support-strip" id="support"><div><div class="eyebrow">NEED A HAND?</div><h2>We're here to help.</h2></div><p>Support channels will be published when an operator-owned contact route is configured.</p><span class="status-pill">SUPPORT CONTACT NOT SET</span></section>
+  </main>
+  <footer><a class="brand" href="/"><span class="brand-mark">C</span><span>CASINO<span class="brand-light">MIAMI</span></span></a><p>Entertainment platform framework. Not currently accepting wagers or payments.</p><div>© <span id="year"></span> CasinoMiami</div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
